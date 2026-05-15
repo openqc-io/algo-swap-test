@@ -5,9 +5,12 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "Measure state overlap between two quantum states using a Fredkin gate.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
-    "education",
-    "ml"
+    "foundational"
   ],
   "techniques": [
     "gate"
@@ -21,9 +24,10 @@
     "fidelity",
     "state-comparison"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 2001
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
